@@ -1,0 +1,106 @@
+1 submitted to the readyQ
+1 begins running
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+Job 1 working
+2 submitted to the readyQ
+2 begins running
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+Job 2 working
+3 submitted to the readyQ
+3 begins running
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+4 submitted to the readyQ
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+Job 3 working
+4 begins running
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+Job 4 working
+GANNT CHART:
+  BurstStart   BurstEnd  JOB
+           0          4  IDLE
+           5        205  1
+         206        306  IDLE
+         307        610  2
+         611        612  IDLE
+         612        920  3
+         920       1221  4
+        1221       1221  FINISHED
